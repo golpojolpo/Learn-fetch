@@ -1,0 +1,143 @@
+/* রিসেট এবং গ্লোবাল স্টাইল */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0c10; /* Obsidian / Deep Dark Background */
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* কন্টেইনার গ্রিড */
+.card-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* প্রিমিয়াম মুভি কার্ড লাক্সারি স্টাইল */
+.movie-card {
+    background: linear-gradient(145deg, #12141c, #1a1d29);
+    width: 360px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.2); /* হালকা গোল্ডেন বর্ডার */
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+    border-color: rgba(212, 175, 55, 0.6);
+}
+
+/* পোস্টার ইমেজ এরিয়া */
+.poster-container {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.poster-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.movie-card:hover .poster-image {
+    transform: scale(1.05);
+}
+
+/* গ্রেডিয়েন্ট ওভারলে (ইমেজের ওপর লেখার টেক্সট ক্লিয়ার করার জন্য) */
+.poster-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60%;
+    background: linear-gradient(to top, #12141c, transparent);
+}
+
+/* ব্যাজ স্টাইল (যেমন: ৪কে, এইচডি বা রেটিং) */
+.movie-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #d4af37, #aa7c11); /* Metallic Gold */
+    color: #000;
+    font-weight: 700;
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* মুভি ডিটেইলস এরিয়া */
+.movie-details {
+    padding: 25px 20px;
+    color: #e0e0e0;
+}
+
+.movie-title {
+    font-family: 'Cinzel', serif; /* ক্লাসিক সিনেমাটিক ফন্ট */
+    font-size: 24px;
+    color: #d4af37; /* Gold Color */
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.movie-tagline {
+    font-size: 12px;
+    color: #8892b0;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* মেটা ডাটা (বছর, ডিউরেশন ইত্যাদি) */
+.movie-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a8b2d1;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 10px;
+}
+
+.movie-meta span strong {
+    color: #ffffff;
+}
+
+/* টেক ক্রু/কাস্ট ডিটেইলস (মুভি ক্রেডিট স্টাইল) */
+.movie-credits {
+    font-size: 11px;
+    color: #8892b0;
+    line-height: 1.6;
+}
+
+.movie-credits p {
+    margin-bottom: 4px;
+}
+
+.movie-credits strong {
+    color: #d4af37;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
